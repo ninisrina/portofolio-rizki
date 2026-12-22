@@ -29,7 +29,6 @@ Edit `js/data.js`:
 - IPK: `profile.gpa` (sekarang 3,38; cincin IPK di bagian Education ikut menyesuaikan)
 - Kata kepemimpinan: `profile.intro`, `profile.roles` (teks berganti di hero), `about.leadership`, dan `leadership` (kartu di Achievements)
 - Instagram / GitHub: `contact.instagram`, `contact.github`
-- Foto TechComFest: `experience` dan `gallery` (taruh file di `assets/img/`)
 - Gambar sertifikat: taruh di `assets/img/certificates/`, isi `certificates[].image`
 - CV baru: timpa `assets/cv/CV_Mohamad_Rizki_Firdous.pdf`
 - Foto hero: timpa `assets/img/rizki-ev.jpg`. Untuk bingkai kotak membulat, ubah `class="portrait"` menjadi `class="portrait sq"` di `index.html`
@@ -59,7 +58,7 @@ Tanpa terminal: di halaman repository pilih **uploading an existing file**, lalu
 Website dibuat dengan bantuan AI (Claude) berdasarkan prompt tertulis:
 1. Prompt awal: struktur section, animasi, dan interaksi.
 2. Prompt revisi: hero baru (foto di kiri, identitas di kanan) dan palet biru-putih-kuning.
-3. Arahan tambahan: foto utama, screenshot di dalam mockup laptop, IPK, dan pengalaman TechComFest 2026.
+3. Arahan tambahan: foto utama, screenshot di dalam mockup laptop, IPK.
 4. Revisi lanjutan: alur halaman disamakan dengan portofolio Nisrina, IPK 3,38, kata-kata kepemimpinan dari CV, dan foto hero gokart listrik dengan bingkai bulat.
 5. Pengujian: desktop, tablet, HP, modal, navigasi, dan unduh CV.
 

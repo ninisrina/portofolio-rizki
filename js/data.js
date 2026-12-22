@@ -9,7 +9,7 @@ window.PORTFOLIO = {
     status: "Open to Work",
     roleLabel: "Teknik Konversi Energi",
     roles: ["Team Leader", "Inspeksi & Pemeliharaan", "Elektrikal Kendaraan Listrik", "Non-Destructive Testing"],
-    intro: "Lulusan D3 Teknik Konversi Energi Politeknik Negeri Semarang yang terbiasa <strong>memimpin tim</strong>: <strong>Ketua Seminar Nasional TechComFest 2026</strong> dan <strong>Ketua Tim PLN ICE 2025</strong>. Berpengalaman inspeksi boiler (NDT 168 tube) dan elektrikal kendaraan listrik, <strong>Juara 1 Endurance KMLI XIII</strong>.",
+    intro: "Lulusan D3 Teknik Konversi Energi Politeknik Negeri Semarang yang terbiasa <strong>memimpin tim</strong>: <strong>Ketua Tim (4 anggota) PLN ICE 2025</strong>. Berpengalaman inspeksi boiler (NDT 168 tube) dan elektrikal kendaraan listrik, <strong>Juara 1 Endurance KMLI XIII</strong>.",
     location: "Semarang, Indonesia",
     gpa: "3,38",
     toeic: "615",
@@ -30,7 +30,6 @@ window.PORTFOLIO = {
     interests: ["Pemeliharaan & inspeksi", "Konversi energi", "Kendaraan listrik", "Battery pack & BMS"],
     character: ["Berjiwa pemimpin", "Teliti dan cermat", "Kerja sama tim", "Analitis", "Sadar K3"],
     leadership: [
-      "<b>Ketua Seminar Nasional</b> TechComFest 2026",
       "<b>Ketua Tim (4 anggota)</b> penyusunan proposal sepeda motor drag listrik, PLN ICE 2025",
       "Bekerja dalam <b>tim multidisiplin</b> dengan target waktu ketat hingga <b>Juara 1 Endurance</b> nasional (KMLI XIII)"
     ],
@@ -60,30 +59,28 @@ window.PORTFOLIO = {
 
   experience: [
     { type: "Magang", org: "PT PLN Indonesia Power — Unit Bisnis Pemeliharaan (UBP Banten 3 Lontar)", role: "Magang Mekanik / Inspeksi", period: "Agu – Sep 2025",
-      image: "assets/img/rizki-pln-crop.jpg",
+      images: [["assets/img/pln-ut.jpg", "Pengukuran ketebalan pipa boiler dengan Ultrasonic Testing"], ["assets/img/pln-tim.jpg", "Inspeksi tube boiler bersama tim"], ["assets/img/pln-pipa.jpg", "Area header dan sambungan tube boiler"], ["assets/img/pln-pltu.jpg", "PLTU Banten 3 Lontar, PLN Indonesia Power"], ["assets/img/certificates/magang-pln.jpg", "Sertifikat Praktik Kerja Lapangan"]],
       points: ["Assessment boiler Unit 2 PLTU Banten 3 Lontar: inspeksi, pengumpulan, dan analisis data kondisi.",
         "Penetrant Testing pada 168 tube boiler di area Penthouse dan Economizer Outlet Header.",
         "Ultrasonic Testing ketebalan dinding pipa sebagai dasar perhitungan sisa umur.",
         "Mengolah data inspeksi di Excel dan menyusun laporan temuan.",
         "Menerapkan prosedur K3 di area pembangkit berisiko tinggi."] },
     { type: "Organisasi", org: "Tim Mobil Listrik Green Peanut — Politeknik Negeri Semarang", role: "Staf Divisi Elektrikal · Ketua Tim Proposal", period: "Jan 2024 – Jan 2026",
-      image: "assets/img/tim-greenpeanut.jpg",
+      images: [["assets/img/tim-greenpeanut.jpg", "Tim Mobil Listrik Green Peanut"], ["assets/img/plnice25-tim.jpg", "Tim Green Peanut, PLN ICE 2025"], ["assets/img/plnice24-tim.jpg", "Tim Green Peanut, PLN ICE 2024"], ["assets/img/certificates/organisasi-2425.jpg", "Sertifikat Staf Divisi Elektrikal 2024/2025"], ["assets/img/certificates/organisasi-2526.jpg", "Sertifikat Staf Divisi Elektrikal 2025/2026"]],
       points: ["Memimpin tim 4 anggota sebagai Ketua Tim penyusunan proposal sepeda motor drag listrik untuk PLN ICE 2025.",
         "Perawatan preventif sistem elektrikal sebelum dan sesudah lomba (baterai, motor, controller, wiring).",
         "Diagnosis dan perbaikan gangguan: panas berlebih, voltage drop, konektor longgar, komunikasi controller.",
         "Analisis data arus, tegangan, suhu, dan konsumsi energi kendaraan.",
         "Merancang dan merakit battery pack LiFePO4 48V 45Ah dan 76,8V 54Ah.",
         "Menangani kelistrikan sepeda motor hidrogen fuel cell (PLN ICE 2024).",
-        "Bekerja dalam tim multidisiplin dengan jadwal lomba yang ketat hingga meraih Juara 1 Endurance KMLI XIII."] },
-    { type: "Kepanitiaan", org: "TechComFest 2026", role: "Ketua Seminar Nasional", period: "2026",
-      image: "",   // ISI: foto dokumentasi, mis. "assets/img/techcomfest.jpg"
-      points: ["Memimpin pelaksanaan Seminar Nasional TechComFest 2026."] /* ISI: tambahkan tema, jumlah peserta, dan tanggung jawab */ }
+        "Bekerja dalam tim multidisiplin dengan jadwal lomba yang ketat hingga meraih Juara 1 Endurance KMLI XIII."] }
   ],
 
   projects: [
     { title: "Pembangkit Hibrida Surya & Air Hujan", category: "Tugas Akhir", art: "hybrid", size: "wide",
       summary: "Prototipe pembangkit listrik energi hibrida dengan Automatic Transfer Switch (ATS).",
-      tech: ["Panel surya", "Tenaga air hujan", "ATS"], images: [],
+      tech: ["Panel surya", "Tenaga air hujan", "ATS"],
+      images: [["assets/img/ta-prototipe.jpg", "Prototipe pembangkit hibrida surya dan air hujan"], ["assets/img/ta-tim.jpg", "Pembuatan tugas akhir bersama tim dan dosen"]],
       details: ["Tugas akhir Diploma III Politeknik Negeri Semarang.", "ATS ditambahkan untuk meningkatkan performa sebagai penyedia energi listrik."] },
     { title: "Battery Pack LiFePO4", category: "Elektrikal", art: "battery", size: "",
       summary: "Perancangan dan perakitan dua battery pack untuk kendaraan listrik.",
@@ -92,17 +89,18 @@ window.PORTFOLIO = {
     { title: "Kelistrikan Kendaraan Listrik Green Peanut", category: "Kendaraan Listrik", size: "tall",
       summary: "Perawatan, diagnosis, dan analisis performa sistem elektrikal kendaraan lomba.",
       tech: ["Multimeter", "Thermal gun", "Data logger", "Controller"],
-      images: [["assets/img/rizki-ev.jpg", "Bersama gokart listrik Green Peanut — PLN ICE 2024"], ["assets/img/tim-greenpeanut.jpg", "Tim Mobil Listrik Green Peanut"]],
+      images: [["assets/img/rizki-ev.jpg", "Bersama gokart listrik Green Peanut — PLN ICE 2024"], ["assets/img/tim-greenpeanut.jpg", "Tim Mobil Listrik Green Peanut"], ["assets/img/plnice25-juara3.jpg", "Juara 3 Micro Car Rally — PLN ICE 2025"], ["assets/img/plnice25-tim.jpg", "Tim Green Peanut di PLN ICE 2025"], ["assets/img/plnice24-tim.jpg", "Tim Green Peanut di PLN ICE 2024"], ["assets/img/kmli-juara.jpg", "Juara 1 Endurance — KMLI XIII"], ["assets/img/kmli-balap.jpg", "Kendaraan lomba di KMLI XIII"]],
       details: ["Perawatan preventif sebelum dan sesudah lomba.", "Diagnosis gangguan hingga kendaraan siap beroperasi.", "Analisis arus, tegangan, suhu, dan konsumsi energi."] },
     { title: "Sepeda Motor Hidrogen Fuel Cell", category: "Energi Alternatif", art: "hydrogen", size: "",
       summary: "Sistem kelistrikan dari fuel cell ke baterai dan motor penggerak.",
-      tech: ["Fuel cell", "Baterai", "Sistem keamanan"], images: [],
+      tech: ["Fuel cell", "Baterai", "Sistem keamanan"],
+      images: [["assets/img/hidrogen-tim.jpg", "Tim rancang bangun sepeda motor hidrogen"], ["assets/img/certificates/hidrogen-plnice24.jpg", "Piagam Finalis 6 Besar PLN ICE 2024"]],
       details: ["Proyek PLN ICE 2024.", "Finalis 6 Besar kategori Rancang Bangun Sepeda Motor Hidrogen."] },
     { title: "Assessment Boiler PLTU Unit 2", category: "Inspeksi", size: "wide",
       summary: "Non-Destructive Testing pada 168 tube boiler dan perhitungan sisa umur pipa.",
       tech: ["Penetrant Testing", "Ultrasonic Testing", "Microsoft Excel"],
-      pos: "50% 56%",
-      images: [["assets/img/rizki-pln.jpg", "Magang di PT PLN Indonesia Power — Unit Bisnis Pemeliharaan"]],
+      pos: "50% 55%",
+      images: [["assets/img/pln-ut.jpg", "Ultrasonic Testing ketebalan pipa boiler"], ["assets/img/pln-tim.jpg", "Inspeksi tube boiler bersama tim"], ["assets/img/pln-pipa.jpg", "Area header dan sambungan tube boiler"], ["assets/img/pln-pltu.jpg", "PLTU Banten 3 Lontar"]],
       details: ["Dikerjakan saat magang di PLTU Banten 3 Lontar (Agu – Sep 2025).", "Data inspeksi dirangkum menjadi laporan temuan untuk mendukung keputusan pemeliharaan."] },
     { title: "Sepeda Motor Drag Listrik", category: "Rancang Bangun", art: "drag", size: "",
       summary: "Proposal rancang bangun untuk PLN ICE 2025, sebagai ketua tim 4 anggota.",
@@ -112,32 +110,50 @@ window.PORTFOLIO = {
 
   // Kartu sorotan kepemimpinan di bagian Achievements
   leadership: [
-    { icon: "crown", kicker: "Kepemimpinan · 2026", title: "Ketua Seminar Nasional TechComFest 2026", text: "Memimpin pelaksanaan Seminar Nasional TechComFest 2026." },   // ISI: tambahkan jumlah peserta/panitia bila ada
-    { icon: "users", kicker: "Kepemimpinan · 2025", title: "Ketua Tim Proposal Drag Listrik, PLN ICE 2025", text: "Memimpin 4 anggota menyusun proposal rancang bangun sepeda motor drag listrik." }
+    { icon: "crown", kicker: "Kepemimpinan · 2025", title: "Ketua Tim Proposal Drag Listrik, PLN ICE 2025", text: "Memimpin 4 anggota menyusun proposal rancang bangun sepeda motor drag listrik." },
+    { icon: "users", kicker: "Kerja Tim · 2024–2025", title: "Tim Multidisiplin Green Peanut", text: "Bekerja dengan target waktu ketat hingga Juara 1 Endurance KMLI XIII dan Juara 3 Micro Car Rally PLN ICE 2025." }
   ],
 
   achievements: [
-    { rank: "Juara 1", title: "Kategori Endurance", event: "Kompetisi Mobil Listrik Indonesia XIII, Politeknik Negeri Bandung", year: "2024", icon: "trophy" },
-    { rank: "Juara 3", title: "Kategori Micro Car Rally", event: "PLN ICE, Institut Teknologi Sepuluh Nopember", year: "2025", icon: "medal" },
-    { rank: "6 Besar", title: "Rancang Bangun Sepeda Motor Hidrogen", event: "PLN Innovation and Competition in Electricity", year: "2024", icon: "award" },
-    { rank: "Peringkat 7", title: "Kategori Gokart Listrik", event: "PLN ICE, Sirkuit Internasional Sentul", year: "2024", icon: "car" }
+    { rank: "Juara 1", title: "Kategori Endurance", event: "Kompetisi Mobil Listrik Indonesia XIII, Politeknik Negeri Bandung", year: "2024", icon: "trophy",
+      photos: [["assets/img/kmli-juara.jpg", "Juara 1 Endurance — KMLI XIII"], ["assets/img/kmli-balap.jpg", "Kendaraan lomba di KMLI XIII"], ["assets/img/certificates/kmli-juara.jpg", "Sertifikat Juara I Kategori Endurance"]] },
+    { rank: "Juara 3", title: "Kategori Micro Car Rally", event: "PLN ICE, Institut Teknologi Sepuluh Nopember", year: "2025", icon: "medal",
+      photos: [["assets/img/plnice25-juara3.jpg", "Juara 3 — PLN ICE 2025"], ["assets/img/plnice25-tim.jpg", "Tim Green Peanut, PLN ICE 2025"]] },
+    { rank: "6 Besar", title: "Rancang Bangun Sepeda Motor Hidrogen", event: "PLN Innovation and Competition in Electricity", year: "2024", icon: "award",
+      photos: [["assets/img/hidrogen-tim.jpg", "Tim rancang bangun sepeda motor hidrogen"], ["assets/img/certificates/hidrogen-plnice24.jpg", "Piagam Finalis 6 Besar"]] },
+    { rank: "Peringkat 7", title: "Kategori Gokart Listrik", event: "PLN ICE, Sirkuit Internasional Sentul", year: "2024", icon: "car",
+      photos: [["assets/img/plnice24-tim.jpg", "Tim Green Peanut di PLN ICE 2024"], ["assets/img/rizki-ev.jpg", "Gokart listrik Green Peanut"]] }
   ],
 
   // drive: ID file Google Drive (pastikan aksesnya "Siapa saja yang memiliki link").
   // image: opsional, taruh gambar di assets/img/certificates/ lalu isi path-nya.
   certificates: [
-    { title: "Pelaksana Senior Pemeliharaan Boiler", group: "kompetensi", kind: "Sertifikat Kompetensi", issuer: "PT Sertifikasi Kompetensi Ketenagalistrikan", date: "Mei 2026 · berlaku hingga Mei 2029", drive: "17b9EKGMw3LiBEcViDUcJNghN55gVRVzX", image: "" },
+    { title: "Pelaksana Senior Pemeliharaan Boiler", group: "kompetensi", kind: "Sertifikat Kompetensi", issuer: "PT Sertifikasi Kompetensi Ketenagalistrikan", date: "Mei 2026 · berlaku hingga Mei 2029", drive: "", image: "assets/img/certificates/kompetensi.jpg" },
+    { title: "Praktik Kerja Lapangan, Bidang Services", group: "magang", kind: "Magang", issuer: "PT PLN Indonesia Power, Unit Bisnis Pemeliharaan", date: "Agu – Sep 2025", drive: "", image: "assets/img/certificates/magang-pln.jpg" },
+    { title: "Juara I Kategori Endurance", group: "lomba", kind: "Lomba", issuer: "Kompetisi Mobil Listrik Indonesia XIII, Politeknik Negeri Bandung", date: "28 Okt – 1 Nov 2024", drive: "", image: "assets/img/certificates/kmli-juara.jpg" },
+    { title: "Peserta KMLI XIII", group: "lomba", kind: "Lomba", issuer: "Kompetisi Mobil Listrik Indonesia XIII, Politeknik Negeri Bandung", date: "28 Okt – 1 Nov 2024", drive: "", image: "assets/img/certificates/kmli-peserta.jpg" },
+    { title: "Finalis 6 Besar Rancang Bangun Sepeda Motor Hidrogen", group: "lomba", kind: "Lomba", issuer: "PLN Innovation and Competition in Electricity (PLN ICE)", date: "10 Sep 2024", drive: "", image: "assets/img/certificates/hidrogen-plnice24.jpg" },
+    { title: "Staf Divisi Elektrikal 2024/2025", group: "magang", kind: "Organisasi", issuer: "Tim Mobil Listrik Green Peanut, Politeknik Negeri Semarang", date: "21 Des 2024", drive: "", image: "assets/img/certificates/organisasi-2425.jpg" },
+    { title: "Staf Divisi Elektrikal 2025/2026", group: "magang", kind: "Organisasi", issuer: "Tim Mobil Listrik Green Peanut, Politeknik Negeri Semarang", date: "24 Jan 2026", drive: "", image: "assets/img/certificates/organisasi-2526.jpg" },
+    { title: "Teknologi Kendaraan Listrik pada Sektor Alat Berat", group: "kompetensi", kind: "Webinar", issuer: "PPSDM KEBTKE, Kementerian ESDM", date: "23 Mei 2025", drive: "1ItzLCTnNCVEaeQwDDR2urSFFW2iH1VgT", image: "assets/img/certificates/webinar-esdm.jpg" },
     { title: "Seminar Nasional K3 2026", group: "kompetensi", kind: "Seminar", issuer: "Universitas Diponegoro", date: "Jun 2026", drive: "1Zu8GLnPzXNWewPLVRmkBasiGfACe5UEA", image: "" },
-    { title: "Teknologi Kendaraan Listrik pada Sektor Alat Berat", group: "kompetensi", kind: "Webinar", issuer: "PPSDM KEBTKE, Kementerian ESDM", date: "Mei 2025", drive: "1ItzLCTnNCVEaeQwDDR2urSFFW2iH1VgT", image: "" },
-    { title: "Mechanical Weekend of Technology 2024", group: "kompetensi", kind: "Seminar Nasional", issuer: "HM Teknik Mesin, Politeknik Negeri Semarang", date: "Nov 2024", drive: "1lLSgFQRUUby0pCHG1hz2A07ECVGxVZhS", image: "" },
-    { title: "Ketua Seminar Nasional TechComFest 2026", group: "panitia", kind: "Kepanitiaan", issuer: "TechComFest", date: "2026", drive: "", image: "" }
+    { title: "Mechanical Weekend of Technology 2024", group: "kompetensi", kind: "Seminar Nasional", issuer: "HM Teknik Mesin, Politeknik Negeri Semarang", date: "Nov 2024", drive: "1lLSgFQRUUby0pCHG1hz2A07ECVGxVZhS", image: "" }
   ],
 
   gallery: [
     { src: "assets/img/tim-greenpeanut.jpg", caption: "Tim Mobil Listrik Green Peanut, Politeknik Negeri Semarang", size: "g-wide" },
     { src: "assets/img/rizki-ev.jpg", caption: "Gokart listrik Green Peanut — PLN ICE 2024", size: "g-tall" },
-    { src: "assets/img/rizki-pln.jpg", caption: "Magang di PT PLN Indonesia Power", size: "g-tall" },
-    { src: "", caption: "Dokumentasi TechComFest 2026 — menyusul", size: "g-wide" } // ISI: isi src dengan path foto
+    { src: "assets/img/pln-pltu.jpg", caption: "Magang di PLTU Banten 3 Lontar", size: "g-tall" },
+    { src: "assets/img/pln-ut.jpg", caption: "Ultrasonic Testing pipa boiler", size: "" },
+    { src: "assets/img/pln-tim.jpg", caption: "Inspeksi tube boiler bersama tim", size: "g-wide" },
+    { src: "assets/img/plnice25-juara3.jpg", caption: "Juara 3 Micro Car Rally — PLN ICE 2025", size: "g-tall" },
+    { src: "assets/img/plnice25-tim.jpg", caption: "Tim Green Peanut — PLN ICE 2025", size: "g-tall" },
+    { src: "assets/img/plnice24-tim.jpg", caption: "Tim Green Peanut — PLN ICE 2024", size: "" },
+    { src: "assets/img/kmli-juara.jpg", caption: "Juara 1 Endurance — KMLI XIII", size: "g-tall" },
+    { src: "assets/img/kmli-balap.jpg", caption: "Persiapan kendaraan di KMLI XIII", size: "g-tall" },
+    { src: "assets/img/hidrogen-tim.jpg", caption: "Rancang bangun sepeda motor hidrogen", size: "g-tall" },
+    { src: "assets/img/ta-prototipe.jpg", caption: "Prototipe tugas akhir pembangkit hibrida", size: "g-tall" },
+    { src: "assets/img/ta-tim.jpg", caption: "Pembuatan tugas akhir bersama tim dan dosen", size: "g-wide" }
     // Tambah foto: { src: "assets/img/nama-foto.jpg", caption: "Keterangan", size: "" }
   ]
 };

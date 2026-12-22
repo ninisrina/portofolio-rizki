@@ -55,8 +55,8 @@
       <div class="job-meta"><span class="period">${x.period}</span><span class="type">${x.type}</span></div>
       <article class="job-card">
         <div><h3>${x.role}</h3><p class="org">${x.org}</p><ul>${tags(x.points)}</ul></div>
-        ${x.image
-          ? `<button class="job-photo" data-exp="${i}" aria-label="Perbesar dokumentasi ${x.org}"><img src="${x.image}" alt="Dokumentasi ${x.org}" loading="lazy">${icon("zoom-in")}</button>`
+        ${x.images && x.images.length
+          ? `<button class="job-photo" data-exp="${i}" aria-label="Lihat ${x.images.length} dokumentasi ${x.org}"><img src="${x.images[0][0]}" alt="${x.images[0][1]}" loading="lazy">${x.images.length > 1 ? `<span class="count">${x.images.length} foto</span>` : ""}${icon("zoom-in")}</button>`
           : `<div class="job-photo empty">${icon("image-plus")}<span>Dokumentasi menyusul</span></div>`}
       </article>
     </li>`).join("");
@@ -100,15 +100,16 @@
     <article class="award reveal" style="--i:${i}">
       <span class="award-ic">${icon(a.icon)}</span><span class="year">${a.year}</span>
       <h3>${a.rank}</h3><p class="a-title">${a.title}</p><p class="muted">${a.event}</p>
+      ${a.photos && a.photos.length ? `<button class="award-photo" data-award="${i}" aria-label="Lihat ${a.photos.length} foto ${a.rank} ${a.title}"><img src="${a.photos[0][0]}" alt="${a.photos[0][1]}" loading="lazy"><span class="count">${a.photos.length} foto</span></button>` : ""}
     </article>`).join("");
 
   $("#certs").innerHTML = D.certificates.map((c, i) => `
     <button class="cert reveal" style="--i:${i % 3}" data-cert="${i}" data-group="${c.group || "kompetensi"}">
-      <span class="paper">${c.image ? `<img src="${c.image}" alt="" loading="lazy">` : `${icon("award")}<span></span><span></span><span></span>`}</span>
+      <span class="paper${c.image ? " has" : ""}">${c.image ? `<img src="${c.image}" alt="" loading="lazy">` : `${icon("award")}<span></span><span></span><span></span>`}</span>
       <span class="kind">${c.kind}</span><b>${c.title}</b><small>${c.issuer}<br>${c.date}</small>
     </button>`).join("");
 
-  const certGroups = [["Semua", "all"], ["Sertifikat & Pelatihan", "kompetensi"], ["Kepanitiaan", "panitia"]];
+  const certGroups = [["Semua", "all"], ["Kompetensi & Pelatihan", "kompetensi"], ["Lomba", "lomba"], ["Magang & Organisasi", "magang"]];
   $("#certFilters").innerHTML = certGroups.map(([t, g], i) => `<button aria-pressed="${!i}" data-group="${g}">${t}</button>`).join("");
   $("#certFilters").addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
@@ -224,12 +225,13 @@
     });
   }
   document.addEventListener("click", e => {
-    const t = e.target.closest("[data-project],[data-cert],[data-shot],[data-exp]"); if (!t) return;
+    const t = e.target.closest("[data-project],[data-cert],[data-shot],[data-exp],[data-award]"); if (!t) return;
     const d = t.dataset;
     if (d.project) project(D.projects[d.project]);
     else if (d.cert) certificate(+d.cert);
     else if (d.shot) { const list = D.gallery.filter(g => g.src); lightbox(list.map(g => [g.src, g.caption]), list.indexOf(D.gallery[d.shot])); }
-    else { const x = D.experience[d.exp]; lightbox([[x.image, x.org]], 0); }
+    else if (d.award) { const a = D.achievements[d.award]; lightbox(a.photos, 0); }
+    else { const x = D.experience[d.exp]; lightbox(x.images, 0); }
   });
 
   /* ---------- Navigasi ---------- */
